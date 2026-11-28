@@ -1,0 +1,4 @@
+upstream: https://github.com/qmonnet/rbpf
+commit: 54c3f2169d9e6724c60447cde12a4454859562bd
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
